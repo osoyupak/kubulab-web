@@ -1,0 +1,18 @@
+{
+  "title": "Wings Match",
+  "order": 6,
+  "slug": "wings-match",
+  "categories": [
+    "Augmented Reality"
+  ],
+  "image": "/media/frame-281-1-9b7428.webp",
+  "cover": "/media/frame-281-1-9b7428.webp",
+  "gallery": [
+    "/media/ipad-1-095acc.webp",
+    "/media/frame-282-81a193.webp",
+    "/media/ipad-4-fd6078.webp",
+    "/media/appstore-3-scaled-e79a13.webp"
+  ],
+  "client": "-",
+  "date": "November 2024"
+}

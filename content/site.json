@@ -1,0 +1,61 @@
+{
+  "name": "Kubulab",
+  "headline": "Research-based design. Playful experiences.",
+  "intro": "We work at the intersection of education, digital experience and spatial design.",
+  "logo": "/media/kubulogo-5d845d.webp",
+  "favicon": "/media/512-kubu-1-120x120-cd4444.webp",
+  "heroProjects": [
+    "gully-in-galata",
+    "saglamci-tuna-yer-bazen-hareket-eder",
+    "wings-match"
+  ],
+  "services": [
+    {
+      "title": "Augmented Reality",
+      "description": "We offer augmented reality (AR) games, toys, and interactive experiences. Our educational and entertaining content enables users to explore both digital and physical worlds."
+    },
+    {
+      "title": "Virtual Reality",
+      "description": "We create virtual reality (VR) experiences for a range of settings, including museums, to offer engaging and interactive digital explorations. Our solutions enhance learning and engagement, bringing art, history, and science to life."
+    },
+    {
+      "title": "Spatial Design",
+      "description": "We create innovative interior solutions that merge with digital technology, transforming spaces into interactive and engaging experiences. Our approach focuses on enriching user experience within physical environments."
+    }
+  ],
+  "aboutImage": "/media/kubulab-tasarim-studyosu.webp",
+  "aboutIntro": "Bringing technology and creative solutions together to deliver inspiring experiences.",
+  "email": "kubulabdesign@gmail.com",
+  "address": [
+    "Marmara Üniversitesi Teknopark",
+    "Başıbüyük Mah. Süreyyapaşa",
+    "Başıbüyük Yolu Sk. No: 4/1 İç Kapı No: 1 34854 MALTEPE / İSTANBUL"
+  ],
+  "instagram": "https://www.instagram.com/kubulab/",
+  "publishing": "https://yayinevi.kubulab.com/",
+  "map": "https://www.google.com/maps/search/?api=1&query=Marmara+%C3%9Cniversitesi+Teknopark+Maltepe+Istanbul",
+  "homeFeatures": [
+    {
+      "title": "Sağlamcı Tuna: Yer Bazen Hareket Eder",
+      "description": "An earthquake awareness story for children—brought to life with AR scenes, mini-games, and narration.",
+      "image": "/media/b1-018c8f.webp",
+      "label": "Publishing",
+      "url": "/publishing/"
+    },
+    {
+      "title": "Wings Match: Discover birds in AR",
+      "description": "Experience Wings Match in Augmented Reality, where kids engage in a memory game, matching wing patterns while exploring birds and their natural habitats. Dive into an immersive journey through nature like never before!",
+      "image": "/media/frame-281-1-9b7428.webp",
+      "label": "View project",
+      "url": "/portfolio/wings-match/"
+    }
+  ],
+  "playkubu": {
+    "title": "PlayKubu",
+    "url": "https://playkubu.com/",
+    "cover": "/media/playkubu-salon.webp",
+    "description": "Interactive AR books, mini-games and VR experiences.",
+    "action": "Explore PlayKubu",
+    "character": "/media/playkubu-tuna-cutout.webp"
+  }
+}

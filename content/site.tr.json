@@ -1,0 +1,35 @@
+{
+  "headline": "Araştırmaya dayalı tasarım. Oyunla zenginleşen deneyimler.",
+  "intro": "Eğitim, dijital deneyim ve mekânsal tasarımın kesişiminde çalışıyoruz.",
+  "aboutIntro": "İlham veren deneyimler tasarlamak için teknolojiyi yaratıcı çözümlerle bir araya getiriyoruz.",
+  "services": [
+    {
+      "title": "Artırılmış Gerçeklik",
+      "description": "Artırılmış gerçeklik (AR) oyunları, oyuncaklar ve etkileşimli deneyimler tasarlıyoruz. Eğitici ve eğlenceli içeriklerimizle hem dijital hem de fiziksel dünyaları keşfetmeye alan açıyoruz."
+    },
+    {
+      "title": "Sanal Gerçeklik",
+      "description": "Müzeler başta olmak üzere farklı ortamlar için etkileşimli sanal gerçeklik (VR) deneyimleri geliştiriyoruz. Sanatı, tarihi ve bilimi keşfetmenin yeni yollarını sunarak öğrenmeyi destekliyoruz."
+    },
+    {
+      "title": "Mekânsal Tasarım",
+      "description": "İç mekân tasarımıyla dijital teknolojileri bir araya getirerek etkileşimli mekân deneyimleri oluşturuyoruz. Tasarım yaklaşımımız, fiziksel ortamlarda kullanıcı deneyimini zenginleştirmeye odaklanıyor."
+    }
+  ],
+  "homeFeatures": [
+    {
+      "title": "Sağlamcı Tuna: Yer Bazen Hareket Eder",
+      "description": "Artırılmış gerçeklik sahneleri, mini oyunlar ve sesli anlatımla canlanan bir deprem farkındalığı hikâyesi.",
+      "label": "Yayınevi"
+    },
+    {
+      "title": "Wings Match: Kuşları AR ile keşfet",
+      "description": "Wings Match ile çocuklar kuşların kanat desenlerini eşleştirirken farklı türleri ve doğal yaşam alanlarını keşfediyor. Artırılmış gerçeklikle doğaya yakından bakmalarını sağlayan bir hafıza oyunu.",
+      "label": "Projeyi incele"
+    }
+  ],
+  "playkubu": {
+    "description": "Etkileşimli AR kitaplar, mini oyunlar ve VR deneyimleri.",
+    "action": "PlayKubu’yu keşfet"
+  }
+}

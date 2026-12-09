@@ -1,0 +1,18 @@
+{
+  "title": "Toy Museum",
+  "order": 4,
+  "slug": "toy-museum",
+  "categories": [
+    "Spatial Design"
+  ],
+  "image": "/media/2-2-b8e099.webp",
+  "cover": "/media/2-2-b8e099.webp",
+  "gallery": [
+    "/media/11-7aaf8d.webp",
+    "/media/3-005297.webp",
+    "/media/oyuncak-muzesidis5-187641.webp",
+    "/media/2-1-dc0043.webp"
+  ],
+  "client": "Çorum Municipality",
+  "date": "August 2024"
+}

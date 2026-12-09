@@ -1,0 +1,36 @@
+{
+  "title": {
+    "tr": "Kubulab Yayınevi",
+    "en": "Kubulab Publishing"
+  },
+  "intro": {
+    "tr": "Tasarım, gündelik yaşam ve öğrenme üzerine kitaplar yayımlıyoruz. Çocuklara yönelik hikâyelerimizi artırılmış gerçeklik, oyun ve sesli anlatımla buluşturuyoruz.",
+    "en": "We publish books about design, everyday life and learning. Our stories for children bring together reading, augmented reality, play and audio narration."
+  },
+  "books": [
+    {
+      "title": "Malzemenin Gündelik Hali",
+      "author": "Ozan Soyupak",
+      "image": "/media/malzemenin-gundelik-hali-kapak.webp",
+      "pages": 56,
+      "isbn": "9786259326719",
+      "url": "https://www.kitapyurdu.com/kitap/malzemenin-gundelik-hali/773954.html",
+      "description": {
+        "tr": "Bir ataç tekrar tekrar büküldüğünde neden kırılır? Plastik şişeler nasıl biçim alır? Ozan Soyupak, gündelik nesneler üzerinden malzemelerin neden seçildiğini, nasıl işlendiğini ve kullanım sırasında nasıl davrandığını anlatıyor.",
+        "en": "Why does a paper clip break when you bend it repeatedly? How does a plastic bottle get its shape? Through familiar objects, Ozan Soyupak explores how materials are chosen, formed and used."
+      }
+    },
+    {
+      "title": "Sağlamcı Tuna: Yer Bazen Hareket Eder",
+      "author": "Ozan Soyupak",
+      "image": "/media/saglamci-tuna-kitap-kapak.webp",
+      "pages": 196,
+      "url": "https://www.kitapyurdu.com/kitap/saglamci-tuna-yer-bazen-hareket-eder/748449.html",
+      "project": "/portfolio/saglamci-tuna-yer-bazen-hareket-eder/",
+      "description": {
+        "tr": "Tuna ve ailesi, plan yapmayı ve küçük önlemlerle depreme hazırlanmayı öğreniyor. Kitaba eşlik eden artırılmış gerçeklik uygulaması, hikâyeyi eğitici oyunlar ve sesli anlatımla genişletiyor.",
+        "en": "Tuna and his family learn how planning and small precautions can help them prepare for an earthquake. A companion augmented reality app extends the story with educational games and audio narration."
+      }
+    }
+  ]
+}
