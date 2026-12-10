@@ -155,6 +155,7 @@ address { font-style: normal; margin-bottom: .7rem; }
 .article-head .meta { margin-top: 1rem; }
 .detail-cover img { max-height: 36rem; object-fit: cover; }
 .post-cover img { max-height: 33rem; }
+.post-cover img[src$="/saglamci-tuna-kitap-mockup-pastel.webp"] { max-height: 40rem; }
 .detail-grid { align-items: start; }
 .detail-actions:empty { display: none; }
 .prose { font-size: 1.085rem; line-height: 1.72; overflow-wrap: anywhere; }
