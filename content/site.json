@@ -1,7 +1,10 @@
 {
   "name": "Kubulab",
-  "headline": "Research-based design. Playful experiences.",
-  "intro": "We work at the intersection of education, digital experience and spatial design.",
+  "headline": [
+    "Design comes alive",
+    "through play."
+  ],
+  "intro": "We design educational games, digital experiences and interactive books.",
   "logo": "/media/kubulogo-5d845d.webp",
   "favicon": "/media/512-kubu-1-120x120-cd4444.webp",
   "heroProjects": [
@@ -19,8 +22,8 @@
       "description": "We create virtual reality (VR) experiences for a range of settings, including museums, to offer engaging and interactive digital explorations. Our solutions enhance learning and engagement, bringing art, history, and science to life."
     },
     {
-      "title": "Spatial Design",
-      "description": "We create innovative interior solutions that merge with digital technology, transforming spaces into interactive and engaging experiences. Our approach focuses on enriching user experience within physical environments."
+      "title": "Industrial Design",
+      "description": "We design physical products around user needs and develop ideas through prototyping, with a focus on toys and learning tools."
     }
   ],
   "aboutImage": "/media/kubulab-tasarim-studyosu.webp",
@@ -57,5 +60,11 @@
     "description": "Interactive AR books, mini-games and VR experiences.",
     "action": "Explore PlayKubu",
     "character": "/media/playkubu-tuna-cutout.webp"
-  }
+  },
+  "homeProjects": [
+    "dolunay-ve-benekli",
+    "saglamci-tuna-yer-bazen-hareket-eder",
+    "gully-in-galata",
+    "wings-match"
+  ]
 }

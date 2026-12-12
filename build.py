@@ -145,10 +145,11 @@ def render_edition(language):
   <link rel="alternate" hreflang="tr" href="{language_url(route, 'tr')}">
   <link rel="icon" href="{esc(site['favicon'])}">
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/studio.css">
   <script src="/site.js" defer></script>
   <title>{esc(title)}</title>
 </head>
-<body>
+<body class="{"home-page" if route == "/" else "inside-page"}">
   <a class="skip" href="#main">{esc(t("skip"))}</a>
   <header class="masthead"><div class="frame bar">
     <a class="brand" href="{home_url}">{img(site['logo'], '', True)}<span>Kubulab</span></a>
@@ -182,26 +183,24 @@ def render_edition(language):
 
 
     projects_by_slug = {project['slug']: project for project in projects}
+    headline, headline_accent = site["headline"]
     featured = [site['playkubu'], *(projects_by_slug[slug] for slug in site['heroProjects'])]
     def hero_slide(project, index):
         description = project.get('description', ', '.join(project.get('categories', [])))
-        action = f'<span class="hero-promo-action">{esc(project["action"])}</span>' if 'action' in project else ''
-        css = 'hero-media hero-promo' if action else 'hero-media'
+        action = project.get('action', t('viewProject'))
+        css = 'hero-media hero-promo' if 'action' in project else 'hero-media'
         character = ''
         if 'character' in project:
             character = f'<span class="hero-character">{img(project["character"], eager=index == 0)}</span>'
         return f'''<a href="{esc(project['url'])}" class="{css}"{'' if index == 0 else ' hidden'}>
       {img(project['cover'], eager=index == 0, css='visual-main')}
       {character}
-      <span class="hero-caption"><strong>{esc(project['title'])}</strong><span>{esc(description)}</span>{action}</span>
+      <span class="hero-caption"><strong>{esc(project['title'])}</strong><span>{esc(description)}</span><span class="hero-promo-action">{esc(action)}</span></span>
     </a>'''
 
     slides = ''.join(hero_slide(project, index) for index, project in enumerate(featured))
-    slide_buttons = ''.join(
-        f'''<button type="button" data-slide="{index}" aria-label="{esc(t('showProject').format(title=project['title']))}" '''
-        f'aria-pressed="{str(index == 0).lower()}"></button>'
-        for index, project in enumerate(featured)
-    )
+    indicators = '<span data-active></span>' + '<span></span>' * (len(featured) - 1)
+    home_projects = [projects_by_slug[slug] for slug in site['homeProjects']]
     services = ''.join(f'<article><h3>{esc(item["title"])}</h3><p>{esc(item["description"])}</p></article>' for item in site['services'])
     features = ''.join(
         f'<article class="feature"><div class="feature-image">{img(item["image"])}</div><div class="feature-copy">'
@@ -210,30 +209,33 @@ def render_edition(language):
     )
     write('/', '', f'''
 <section class="hero"><div class="frame hero-grid">
-  <div class="hero-copy"><p class="eyebrow">{esc(t("tagline"))}</p>
-    <h1>{esc(site['headline'])}</h1>
-    <p class="hero-intro">{esc(site['intro'])}</p>
-    <div class="actions">{link(t("explore"), '/works/', 'button')}{link(t("aboutKubulab"), '/about-us/', 'text-link')}</div>
+  <div class="hero-copy">
+    <div><p class="eyebrow">{esc(t("tagline"))} · {esc(t("city"))}</p>
+      <h1>{esc(headline)} <span>{esc(headline_accent)}</span></h1>
+    </div>
+    <div class="hero-aside"><p class="hero-intro">{esc(site['intro'])}</p>
+      <div class="actions">{link(t("explore"), '/works/', 'button')}{link(t("aboutKubulab"), '/about-us/', 'text-link')}</div>
+    </div>
   </div>
   <div class="hero-slider" role="region" aria-label="{esc(t("featured"))}" aria-roledescription="{esc(t("carousel"))}">
     <div class="hero-slides">{slides}</div>
     <div class="hero-controls" hidden>
-      <button type="button" class="hero-step" data-step="-1">{esc(t("previous"))}</button>
-      <div class="hero-dots" role="group" aria-label="{esc(t("pickProject"))}">{slide_buttons}</div>
-      <button type="button" class="hero-step" data-step="1">{esc(t("next"))}</button>
+      <button type="button" class="hero-step" data-step="-1" aria-label="{esc(t("previous"))}"></button>
+      <div class="hero-dots" aria-hidden="true">{indicators}</div>
+      <button type="button" class="hero-step" data-step="1" aria-label="{esc(t("next"))}"></button>
     </div>
     <p class="sr-only hero-status" aria-live="polite" aria-atomic="true"></p>
   </div>
 </div></section>
-<section class="frame section">
+<section class="frame section home-works">
   <header class="section-head"><h2>{esc(t("selected"))}</h2>{link(t("allProjects"), '/works/', 'text-link')}</header>
-  <div class="work-grid">{''.join(map(project_card, projects[:4]))}</div>
+  <div class="work-grid">{''.join(map(project_card, home_projects))}</div>
 </section>
 <section class="services"><div class="frame section">
   <header class="section-head"><h2>{esc(t("services"))}</h2></header>
   <div class="service-grid">{services}</div>
 </div></section>
-<section class="frame section"><header class="section-head"><h2>{esc(t("publishingPlay"))}</h2></header>
+<section class="frame section home-features"><header class="section-head"><h2>{esc(t("publishingPlay"))}</h2></header>
   <div class="feature-grid">{features}</div>
 </section>
 <section class="frame section latest">

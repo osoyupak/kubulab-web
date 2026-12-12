@@ -29,7 +29,7 @@ const carousel = document.querySelector('.hero-slider');
 if (carousel) {
   const slides = [...carousel.querySelectorAll('.hero-media')];
   const controls = carousel.querySelector('.hero-controls');
-  const dots = [...controls.querySelectorAll('[data-slide]')];
+  const dots = [...controls.querySelectorAll('.hero-dots span')];
   const announcement = carousel.querySelector('.hero-status');
   let active = 0;
 
@@ -38,16 +38,11 @@ if (carousel) {
     const button = event.target.closest('button');
     if (!button) return;
 
-    const selected = button.hasAttribute('data-slide')
-      ? Number(button.dataset.slide)
-      : (active + Number(button.dataset.step) + slides.length) % slides.length;
-
-    if (selected === active) return;
     slides[active].hidden = true;
-    dots[active].setAttribute('aria-pressed', 'false');
-    active = selected;
+    dots[active].removeAttribute('data-active');
+    active = (active + Number(button.dataset.step) + slides.length) % slides.length;
     slides[active].hidden = false;
-    dots[active].setAttribute('aria-pressed', 'true');
+    dots[active].setAttribute('data-active', '');
     announcement.textContent = slides[active].querySelector('strong').textContent;
   });
 }

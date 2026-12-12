@@ -1,6 +1,9 @@
 {
-  "headline": "Araştırmaya dayalı tasarım. Oyunla zenginleşen deneyimler.",
-  "intro": "Eğitim, dijital deneyim ve mekânsal tasarımın kesişiminde çalışıyoruz.",
+  "headline": [
+    "Tasarım, oyunla",
+    "hayat bulur."
+  ],
+  "intro": "Eğitici oyunlar, dijital deneyimler ve etkileşimli kitaplar tasarlıyoruz.",
   "aboutIntro": "İlham veren deneyimler tasarlamak için teknolojiyi yaratıcı çözümlerle bir araya getiriyoruz.",
   "services": [
     {
@@ -12,8 +15,8 @@
       "description": "Müzeler başta olmak üzere farklı ortamlar için etkileşimli sanal gerçeklik (VR) deneyimleri geliştiriyoruz. Sanatı, tarihi ve bilimi keşfetmenin yeni yollarını sunarak öğrenmeyi destekliyoruz."
     },
     {
-      "title": "Mekânsal Tasarım",
-      "description": "İç mekân tasarımıyla dijital teknolojileri bir araya getirerek etkileşimli mekân deneyimleri oluşturuyoruz. Tasarım yaklaşımımız, fiziksel ortamlarda kullanıcı deneyimini zenginleştirmeye odaklanıyor."
+      "title": "Endüstriyel Tasarım",
+      "description": "Kullanıcı ihtiyaçlarından yola çıkarak fiziksel ürünler tasarlıyor, fikirleri prototiplerle geliştiriyoruz. Oyuncaklar ve öğrenme araçları çalışma alanlarımız arasında."
     }
   ],
   "homeFeatures": [
