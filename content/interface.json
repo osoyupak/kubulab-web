@@ -47,8 +47,7 @@
     "printedLanguage": "Print edition in Turkish",
     "pageCount": "{pages} pages",
     "bookstore": "View on Kitapyurdu",
-    "bookProject": "Project and digital experience",
-    "publisherSite": "Visit the publishing website"
+    "bookProject": "Project and digital experience"
   },
   "tr": {
     "languageName": "Türkçe",
@@ -98,7 +97,6 @@
     "printedLanguage": "Türkçe basılı kitap",
     "pageCount": "{pages} sayfa",
     "bookstore": "Kitapyurdu’nda incele",
-    "bookProject": "Proje ve dijital deneyim",
-    "publisherSite": "Yayınevi sitesini aç"
+    "bookProject": "Proje ve dijital deneyim"
   }
 }

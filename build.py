@@ -283,7 +283,7 @@ def render_edition(language):
     publishing_intro = publishing['intro'][language]
     write('/publishing/', publishing_title, page_intro(publishing_title, publishing_intro) + f'''
 <section class="frame section listing">
-  <header class="section-head"><h2>{esc(t('books'))}</h2>{link(t('publisherSite'), site['publishing'], 'text-link')}</header>
+  <header class="section-head"><h2>{esc(t('books'))}</h2></header>
   <div class="book-grid">{''.join(map(book_card, publishing['books']))}</div>
 </section>''', active='/publishing/', description=publishing_intro)
 
