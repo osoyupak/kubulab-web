@@ -4,6 +4,7 @@ from html import escape
 from os import environ
 from pathlib import Path
 from shutil import copytree, rmtree
+from xml.etree.ElementTree import Element, ElementTree, SubElement, indent
 import json
 import re
 
@@ -133,14 +134,17 @@ def render_edition(language):
         markup = re.sub(r'href="(/[^"]*)"', localize_link, markup)
         navigation = re.sub(r'href="(/[^"]*)"', localize_link, nav(active))
         home_url = local_path('/', language)
-        robots = '<meta name="robots" content="noindex">' if not INDEXABLE or route == '/404.html' else ''
+        if INDEXABLE and route != '/404.html':
+            indexing = f'<link rel="canonical" href="{esc(language_url(route, language))}">'
+        else:
+            indexing = '<meta name="robots" content="noindex">'
         pages[localized_route] = f'''<!doctype html>
 <html lang="{language}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{esc(description or site['intro'])}">
-  {robots}
+  {indexing}
   <link rel="alternate" hreflang="en" href="{language_url(route, 'en')}">
   <link rel="alternate" hreflang="tr" href="{language_url(route, 'tr')}">
   <link rel="icon" href="{esc(site['favicon'])}">
@@ -354,4 +358,16 @@ for route, markup in pages.items():
     if SITE_BASE_PATH:
         markup = re.sub(r'\b(href|src)="/(?!/)', lambda m: f'{m[1]}="{SITE_BASE_PATH}/', markup)
     path.write_text(markup, encoding='utf-8')
+if INDEXABLE:
+    sitemap = Element('urlset', xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+    for route in sorted(pages):
+        if not route.endswith('/404.html'):
+            SubElement(SubElement(sitemap, 'url'), 'loc').text = SITE_ORIGIN + route
+    indent(sitemap, space='  ')
+    ElementTree(sitemap).write(DIST / 'sitemap.xml', encoding='utf-8', xml_declaration=True)
+    (DIST / 'robots.txt').write_text(
+        f'User-agent: *\nDisallow:\nSitemap: {SITE_ORIGIN}/sitemap.xml\n',
+        encoding='utf-8',
+    )
+
 print(f'Built {len(pages)} pages in {DIST}')
